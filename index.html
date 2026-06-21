@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tumelo Kobola - Graphic Designer, Web Developer &amp; Digital Specialist</title>
+  <meta name="description" content="Tumelo Kobola - multidisciplinary graphic designer and web developer, crafting refined brand identities, digital experiences, and visual systems." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── PRELOADER ───────────────────────────────────────────── -->
+  <div id="preloader" aria-hidden="true">
+    <div class="pre-mark">
+      <span style="animation-delay:.05s">T</span><span style="animation-delay:.1s">K</span>
+    </div>
+    <div class="pre-bar"><div class="pre-bar-fill"></div></div>
+    <div class="pre-tag">Loading Portfolio</div>
+  </div>
+
+  <!-- ── ASSET LIGHTBOX ──────────────────────────────────────── -->
+  <div class="asset-lightbox" id="assetLightbox">
+    <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+    <img src="" alt="" id="lightboxImg">
+    <video id="lightboxVideo" controls playsinline preload="metadata">
+      <source src="" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <span class="lightbox-caption" id="lightboxCaption"></span>
+  </div>
+
+  <!-- ── SIDE PROGRESS RAIL ──────────────────────────────────── -->
+  <div id="progressRail" aria-hidden="true">
+    <span class="rail-index" id="railIndex"><em>01</em> / 06</span>
+    <div class="rail-track"><div class="rail-fill" id="railFill"></div></div>
+  </div>
+
+  <!-- ── NAV ─────────────────────────────────────────────────── -->
+  <nav id="mainNav">
+    <a href="#hero" class="nav-logo">TK<em>✦</em></a>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="nav-drawer" id="navDrawer">
+    <a href="#work" class="drawer-link">Work</a>
+    <a href="#services" class="drawer-link">Services</a>
+    <a href="#about" class="drawer-link">About</a>
+    <a href="#process" class="drawer-link">Process</a>
+    <a href="#contact" class="drawer-link"><em>Contact</em></a>
+    <div class="drawer-foot">
+      <span>Johannesburg, ZA</span>
+      <span>Tumelo Kobola</span>
+    </div>
+  </div>
+
+  <!-- ── MAIN SITE ─────────────────────────────────────────────── -->
+  <div id="mainSite">
+
+    <!-- ── HERO ──────────────────────────────────────────────── -->
+    <section id="hero">
+
+      <div class="hero-photo-bg">
+        <img src="img/molawa/big-billboard-template-building-city-(1).jpg" alt="Featured campaign work">
+      </div>
+
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">Graphic Design, Web Development &amp; Digital Specialist</p>
+        <h1 class="hero-title reveal reveal-delay-1">
+          TUMELO<br>
+          <em>Kobola</em>
+        </h1>
+        <div class="hero-descriptor reveal reveal-delay-2">
+          <span class="hero-descriptor-line"></span>
+          <p>Multidisciplinary designer building brand systems and digital experiences with precision, restraint, and intent.</p>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>Scroll to Explore</span>
+        <div class="hero-scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ── MARQUEE ────────────────────────────────────────────── -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Graphic Design <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Video Editing <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Web Development <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Brand Identity <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Motion Graphics <span class="marquee-dot"></span></span>
+        <span class="marquee-item">UI / UX Design <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Print Production <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Graphic Design <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Video Editing <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Web Development <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Brand Identity <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Motion Graphics <span class="marquee-dot"></span></span>
+        <span class="marquee-item">UI / UX Design <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Print Production <span class="marquee-dot"></span></span>
+      </div>
+    </div>
+
+    <!-- ── STATS BANNER ─────────────────────────────────────── -->
+    <div id="stats-banner">
+      <div class="stats-grid">
+        <div class="stat-block reveal">
+          <span class="stat-number">5+</span>
+          <div class="stat-label">Years Active</div>
+          <div class="stat-detail">Design practice since 2020</div>
+        </div>
+        <div class="stat-block reveal reveal-delay-1">
+          <span class="stat-number">40+</span>
+          <div class="stat-label">Projects Delivered</div>
+          <div class="stat-detail">Across branding, web &amp; print</div>
+        </div>
+        <div class="stat-block reveal reveal-delay-2">
+          <span class="stat-number">6</span>
+          <div class="stat-label">Active Clients</div>
+          <div class="stat-detail">Ongoing creative partnerships</div>
+        </div>
+        <div class="stat-block reveal reveal-delay-3">
+          <span class="stat-number">10+</span>
+          <div class="stat-label">Tools Mastered</div>
+          <div class="stat-detail">From Figma to Premiere Pro</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── ABOUT ─────────────────────────────────────────────── -->
+    <section id="about">
+
+      <div class="about-images">
+        <div class="about-img-primary reveal">
+          <img src="img/Tumelo Kobola.png" alt="Tumelo Kobola, graphic designer, web developer, social media manager">
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="section-label reveal">
+          <span>001</span> About
+        </div>
+        <h2 class="about-headline reveal reveal-delay-1">
+          Crafting Visual<br><em>Systems That Work</em>
+        </h2>
+        <p class="about-body reveal reveal-delay-2">
+          I'm <strong>Tumelo Kobola</strong>, a multidisciplinary creative specialising in graphic design and web development. My work exists at the intersection of art and technology - crafting refined, functional experiences that are visually striking and intentionally built to serve a purpose.
+        </p>
+        <p class="about-body reveal reveal-delay-3">
+          With a foundation in <strong>branding, digital design, and web development</strong>, I combine creativity with strategy to solve problems and deliver seamless experiences. Simplicity, detail, and intention are what make work truly memorable.
+        </p>
+
+        <div class="about-tools reveal reveal-delay-3">
+          <span class="tool-tag">Photoshop</span>
+          <span class="tool-tag">Illustrator</span>
+          <span class="tool-tag">InDesign</span>
+          <span class="tool-tag">Premiere Pro</span>
+          <span class="tool-tag">After Effects</span>
+          <span class="tool-tag">Figma</span>
+          <span class="tool-tag">HTML / CSS</span>
+          <span class="tool-tag">JavaScript</span>
+        </div>
+
+        <div class="about-skills reveal reveal-delay-4">
+          <a href="#work" class="skill-tag">Selected Work</a>
+          <a href="#services" class="skill-tag">What I Offer</a>
+          <a href="#contact" class="skill-tag">Get In Touch</a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── WORK ──────────────────────────────────────────────── -->
+    <section id="work">
+      <div class="work-header">
+        <div>
+          <div class="section-label reveal">
+            <span>002</span> Selected Clients
+          </div>
+          <h2 class="work-title reveal reveal-delay-1">My Work</h2>
+        </div>
+        <p class="work-subtext reveal reveal-delay-2">
+          A selection of brand identities, campaigns, and digital experiences - built with intention, delivered with precision.
+        </p>
+      </div>
+
+      <div class="work-carousel-wrap">
+        <button class="work-arrow work-arrow--prev" onclick="scrollWork(-1)" aria-label="Previous projects">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+
+        <div class="work-carousel" id="workCarousel">
+
+          <article class="work-card reveal" tabindex="0" onclick="openProject('c1')" role="button" aria-label="View Minerals Council SA case study">
+            <div class="work-card-img">
+              <img src="img/minerals council south africa/mcsa.jpg" alt="Minerals Council South Africa campaign visual">
+              <div class="work-card-overlay">
+                <span class="work-card-cta">Case Study →</span>
+              </div>
+            </div>
+            <div class="work-card-info">
+              <h3 class="work-card-name">Minerals Council SA</h3>
+              <span class="work-card-cat">Mining Industry</span>
+            </div>
+          </article>
+
+           <article class="work-card reveal reveal-delay-1" tabindex="0" onclick="openProject('c2')" role="button" aria-label="View GDG Pretoria case study">
+            <div class="work-card-img">
+              <img src="img/gdg pretoria/GDG logo.jpg" alt="GDG Pretoria, Google Developer Group">
+              <div class="work-card-overlay">
+                <span class="work-card-cta">Case Study →</span>
+              </div>
+            </div>
+            <div class="work-card-info">
+              <h3 class="work-card-name">GDG Pretoria</h3>
+              <span class="work-card-cat">Tech Community</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal reveal-delay-1" tabindex="0" onclick="openProject('c3')" role="button" aria-label="View Motoring Mavericks case study">
+            <div class="work-card-img">
+              <img src="img/motoring mavericks/mm-nada.jpg" alt="Motoring Mavericks brand visual, NADA">
+              <div class="work-card-overlay">
+                <span class="work-card-cta">Case Study →</span>
+              </div>
+            </div>
+            <div class="work-card-info">
+              <h3 class="work-card-name">Motoring Mavericks</h3>
+              <span class="work-card-cat">Automotive</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal reveal-delay-2" tabindex="0" onclick="openProject('c4')" role="button" aria-label="View Mitjie Mogoale case study">
+            <div class="work-card-img">
+              <img src="img/mitjie_mogoale/mitjie logo.jpg" alt="Mitjie Mogoale logo, Mitjie Mogoale Social Work and Wellness Consultants">
+              <div class="work-card-overlay">
+                <span class="work-card-cta">Case Study →</span>
+              </div>
+            </div>
+            <div class="work-card-info">
+              <h3 class="work-card-name">Mitjie Mogoale</h3>
+              <span class="work-card-cat">Social Services</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal" tabindex="0" onclick="openProject('c5')" role="button" aria-label="View Brew case study">
+            <div class="work-card-img">
+              <img src="img/brew/sized brew sign.jpg" alt="Brew signage">
+              <div class="work-card-overlay">
+                <span class="work-card-cta">Case Study →</span>
+              </div>
+            </div>
+            <div class="work-card-info">
+              <h3 class="work-card-name">Brew</h3>
+              <span class="work-card-cat">Food &amp; Beverage</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal reveal-delay-2" tabindex="0" onclick="openProject('c6')" role="button" aria-label="View Molawa case study">
+            <div class="work-card-img">
+              <img src="img/molawa/signage.jpg" alt="Molawa signage">
+              <div class="work-card-overlay">
+                <span class="work-card-cta">Case Study →</span>
+              </div>
+            </div>
+            <div class="work-card-info">
+              <h3 class="work-card-name">Molawa</h3>
+              <span class="work-card-cat">Fashion</span>
+            </div>
+          </article>
+
+        </div><!-- /.work-carousel -->
+
+        <button class="work-arrow work-arrow--next" onclick="scrollWork(1)" aria-label="Next projects">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+    </section>
+
+    <!-- ── SERVICES ──────────────────────────────────────────── -->
+    <section id="services">
+
+      <div class="services-bg-text" aria-hidden="true">Services</div>
+
+      <div class="services-header">
+        <div class="section-label reveal">
+          <span>003</span> What I Offer
+        </div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Built to<br><em>Perform</em>
+        </h2>
+        <p class="services-intro reveal reveal-delay-2">
+          From concept to final file - I deliver design that works across every touchpoint, industry, and format.
+        </p>
+      </div>
+
+      <div class="services-cols">
+
+        <div class="svc-col reveal">
+          <h3 class="svc-name">Brand Identity Design</h3>
+          <p class="svc-desc">A complete brand system - logos, colour palettes, typography, and guidelines built to communicate your values instantly and consistently across every touchpoint.</p>
+          <ul class="svc-list">
+            <li>Logo &amp; Wordmark Design</li>
+            <li>Colour &amp; Typography Systems</li>
+            <li>Brand Guidelines</li>
+            <li>Stationery &amp; Collateral</li>
+          </ul>
+        </div>
+
+        <div class="svc-col reveal reveal-delay-1">
+          <h3 class="svc-name">Print &amp; Publication</h3>
+          <p class="svc-desc">From event programmes and brochures to posters and packaging - precise, print-ready design that looks just as good in hand as it does on screen.</p>
+          <ul class="svc-list">
+            <li>Event Programmes &amp; Invitations</li>
+            <li>Brochures &amp; Catalogues</li>
+            <li>Packaging Design</li>
+            <li>Signage &amp; Large Format</li>
+          </ul>
+        </div>
+
+        <div class="svc-col reveal reveal-delay-2">
+          <h3 class="svc-name">Digital &amp; Social Media</h3>
+          <p class="svc-desc">Scroll-stopping content and cohesive templates that maintain brand integrity across platforms - built for consistency at scale.</p>
+          <ul class="svc-list">
+            <li>Social Media Templates</li>
+            <li>Campaign Visual Kits</li>
+            <li>Email &amp; Newsletter Design</li>
+            <li>Digital Ads &amp; Banners</li>
+          </ul>
+        </div>
+
+        <div class="svc-col reveal">
+          <h3 class="svc-name">Motion &amp; Video</h3>
+          <p class="svc-desc">Motion graphics, video editing, and animated content that bring brands to life - from social reels to full event production.</p>
+          <ul class="svc-list">
+            <li>Motion Graphics</li>
+            <li>Video Editing &amp; Post-Production</li>
+            <li>Animated Social Content</li>
+            <li>Event Visual Production</li>
+          </ul>
+        </div>
+
+        <div class="svc-col reveal reveal-delay-1">
+          <h3 class="svc-name">Web Design &amp; Development</h3>
+          <p class="svc-desc">Clean, responsive websites designed with purpose and built to perform - from portfolio sites to brand landing pages.</p>
+          <ul class="svc-list">
+            <li>UI / UX Design</li>
+            <li>Responsive Web Development</li>
+            <li>Portfolio &amp; Landing Pages</li>
+            <li>HTML / CSS / JavaScript</li>
+          </ul>
+        </div>
+
+        <div class="svc-col reveal reveal-delay-2">
+          <h3 class="svc-name">Creative Direction</h3>
+          <p class="svc-desc">Strategic oversight across campaigns, brand rollouts, and content systems - ensuring every piece of communication is visually coherent and purposeful.</p>
+          <ul class="svc-list">
+            <li>Campaign Art Direction</li>
+            <li>Brand Strategy &amp; Positioning</li>
+            <li>Content System Design</li>
+            <li>Cross-Platform Consistency</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── PROCESS ────────────────────────────────────────────── -->
+    <section id="process">
+      <div class="process-header">
+        <div>
+          <div class="section-label reveal">
+            <span>004</span> How I Work
+          </div>
+          <h2 class="section-title reveal reveal-delay-1">
+            The <em>Method</em>
+          </h2>
+        </div>
+        <p class="process-subhead reveal reveal-delay-2">
+          Every project follows a clear, collaborative process - from first brief to final handoff. No guesswork, no surprises.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-item reveal">
+          <div class="process-num">01</div>
+          <h3 class="process-name">Discover</h3>
+          <p class="process-desc">Deep immersion in your world - audience, competitors, culture. I ask the uncomfortable questions until the real problem surfaces.</p>
+        </div>
+        <div class="process-item reveal reveal-delay-1">
+          <div class="process-num">02</div>
+          <h3 class="process-name">Define</h3>
+          <p class="process-desc">Distilling research into a strategic creative direction. One clear, true idea that will guide every design decision forward.</p>
+        </div>
+        <div class="process-item reveal reveal-delay-2">
+          <div class="process-num">03</div>
+          <h3 class="process-name">Design</h3>
+          <p class="process-desc">Exploration, iteration, refinement. Multiple directions, honest critique, until one vision becomes undeniably right.</p>
+        </div>
+        <div class="process-item reveal reveal-delay-3">
+          <div class="process-num">04</div>
+          <h3 class="process-name">Deliver</h3>
+          <p class="process-desc">Final assets, brand guidelines, handoff documentation. Everything you need to carry the work forward with confidence.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ────────────────────────────────────────────── -->
+    <section id="contact">
+
+      <div class="contact-photo-bg">
+        <img src="img/brew/falling paper cups.png" alt="Featured work for Brew Cafe">
+      </div>
+      <div class="contact-overlay" aria-hidden="true"></div>
+
+      <div class="contact-body">
+        <p class="contact-eyebrow reveal">
+          <em>Need more information?</em>
+        </p>
+        <h2 class="contact-title reveal reveal-delay-1">Get In Touch</h2>
+        <p class="contact-cta-text reveal reveal-delay-2">
+          Have a project in mind? Whether it's a brand refresh, a campaign, or something entirely new - I'd love to hear about it. Let's build something worth remembering.
+        </p>
+        <div class="contact-actions reveal reveal-delay-3">
+          <a href="mailto:kobolatella@gmail.com" class="contact-msg-btn">Message Me</a>
+        </div>
+        <div class="contact-links reveal reveal-delay-4">
+          <a href="https://www.linkedin.com/in/tumelo-kobola-17970b317" class="contact-link" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <span class="contact-divider">·</span>
+          <a href="https://www.behance.net/tumelokobola" class="contact-link" target="_blank" rel="noopener">Behance ↗</a>
+          <span class="contact-divider">·</span>
+          <a href="#" class="contact-link">Instagram ↗</a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── FOOTER ─────────────────────────────────────────────── -->
+    <footer>
+      <span class="footer-copy">© 2026 Tumelo Kobola</span>
+      <a href="#hero" class="footer-back">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+        Back to top
+      </a>
+    </footer>
+
+  </div><!-- /#mainSite -->
+
+  <!-- ════════════════════════════════════════════════════
+       PROJECT PAGES (full-screen overlays)
+  ════════════════════════════════════════════════════ -->
+
+  <!-- PROJECT PAGE: Minerals Council SA -->
+  <div class="project-page" id="page-c1">
+    <div class="pp-nav">
+      <button class="pp-back" onclick="closeProject()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back</span>
+      </button>
+      <span class="pp-nav-title">Minerals Council SA</span>
+      <span class="pp-nav-index">01 / 06</span>
+    </div>
+
+    <div class="pp-hero">
+      <div class="pp-hero-visual p1-bg">
+        <div class="pp-hero-num"><img src="img/minerals council south africa/mcsa.jpg" alt="Minerals Council South Africa campaign visual"></div>
+      </div>
+      <div class="pp-hero-info">
+        <p class="pp-category">Corporate / Mining Industry</p>
+        <h1 class="pp-title">Minerals Council<br>South Africa</h1>
+        <p class="pp-role">Graphic Designer &amp; Video Editor · 2025–Present</p>
+        <div class="pp-tags">
+          <span>Photoshop</span><span>Premiere Pro</span><span>InDesign</span><span>After Effects</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pp-body">
+      <div class="pp-overview">
+        <div class="pp-section-label">Overview</div>
+        <p>The <strong>Minerals Council South Africa</strong> is a leading industry body representing mining companies across the country. As a Graphic Designer, I contribute to the visual communication of the Minerals Council across key industry events - supporting <strong>FOGAP 2026</strong>, <strong>Mining Indaba 2026</strong>, and the <strong>Junior &amp; Emerging Miners Desk Webinar</strong>.</p>
+      </div>
+
+      <div class="pp-contributions">
+        <div class="pp-section-label">Role &amp; Contributions</div>
+        <ul class="pp-contrib-list">
+          <li>Designing templates and end screens for live events</li>
+          <li>Creating social media content and campaign visuals</li>
+          <li>Editing and producing video content based on voiceovers</li>
+          <li>Maintaining visual consistency across all communications</li>
+          <li>Social media management</li>
+          <li>Designing event materials: programmes, invitations, media statement banners</li>
+        </ul>
+      </div>
+
+      <div class="pp-section-label">Key Projects</div>
+
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Mining Indaba 2026</span><span class="pp-project-year">2026</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body open">
+          <p class="pp-project-desc">One of the largest mining investment conferences in Africa. I designed a full suite of event assets to support both live and digital experiences for industry leaders, investors, and government representatives.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/mining indaba 26/Quote post.jpg','Quote Post')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/mining indaba 26/Quote post.jpg" alt="Quote Post"></div>
+              <div class="pp-asset-label">Quote Post</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/mining indaba 26/media statement banner.jpg','Media Statement')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/mining indaba 26/media statement banner.jpg" alt="Media Statement"></div>
+              <div class="pp-asset-label">Media Statement</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/mining indaba 26/mi26 ad.png','Advertisement')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/mining indaba 26/mi26 ad.png" alt="Advertisement"></div>
+              <div class="pp-asset-label">Advertisement</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/mining indaba 26/Speaker announcement poster.jpg','Speaker Announcement Template')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/mining indaba 26/Speaker announcement poster.jpg" alt="Speaker Announcement Template"></div>
+              <div class="pp-asset-label">Speaker Announcement Template</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/mining indaba 26/ypp announcment poster.jpg','YPP Announcement Poster')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/mining indaba 26/ypp announcment poster.jpg" alt="YPP Announcement Poster"></div>
+              <div class="pp-asset-label">YPP Announcement Poster</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Missing Persons Locator System Workshop (MLPS 2026)</span><span class="pp-project-year">2026</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body">
+          <p class="pp-project-desc">Designed a cohesive visual suite for MLPS 2026, aligned with the Minerals Council's brand standards and communication pillars.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/missing persons locator systems/Exhibitors Showcase.mp4','Exhibitors Showcase')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/missing persons locator systems/Exhibitors Showcase.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Exhibitors Showcase</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/missing persons locator systems/Media Statement (MPLS).jpg','Media Statement')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/missing persons locator systems/Media Statement (MPLS).jpg" alt="Media Statement"></div>
+              <div class="pp-asset-label">Media Statement</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/missing persons locator systems/Closing gif.mp4','Speaker Carousel')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/missing persons locator systems/Closing gif.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Speaker Carousel</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/missing persons locator systems/MPLS-social media posts.mp4','Opening Carousel')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/missing persons locator systems/MPLS-social media posts.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Opening Carousel</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">FOGAP 2026</span><span class="pp-project-year">2026</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body">
+          <p class="pp-project-desc">Designed a cohesive visual suite for FOGAP 2026, aligned with the Minerals Council's brand standards and communication pillars.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/fogap/Media Statement.jpg','Media Statement Template')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/fogap/Media Statement.jpg" alt="Media Statement Template"></div>
+              <div class="pp-asset-label">Media Statement Template</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/fogap/Japie Fullard.jpg','Speaker Announcement Template')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/fogap/Japie Fullard.jpg" alt="Speaker Announcement Template"></div>
+              <div class="pp-asset-label">Speaker Announcement Template</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/fogap/Angela.jpg','Speaker Announcement Template')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/fogap/Angela.jpg" alt="Speaker Announcement Template"></div>
+              <div class="pp-asset-label">Speaker Announcement Template</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/fogap/Invitation.jpg','Invitation')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/fogap/Invitation.jpg" alt="Invitation"></div>
+              <div class="pp-asset-label">Invitation</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/fogap/Media Invitation.jpg','Media Invitation')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/fogap/Media Invitation.jpg" alt="Media Invitation"></div>
+              <div class="pp-asset-label">Media Invitation</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/fogap/FOGAP TEMPLATE (2).mp4','Carousel')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/fogap/FOGAP TEMPLATE (2).mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Carousel</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/fogap/FOGAP Endscreen/LI & FB.mp4','Endscreen')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/fogap/FOGAP Endscreen/LI & FB.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Endscreen</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Women in Mining (WiM) </span><span class="pp-project-year">2026</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body">
+          <p class="pp-project-desc">Women in Mining Newsletter - a communication initiative highlighting the role and advancement of women in the mining industry. I designed layout templates and produced motion content.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/wim newsletter/Quote post.jpg','Quote Post')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/wim newsletter/Quote post.jpg" alt="Quote Post"></div>
+              <div class="pp-asset-label">Quote Post</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/minerals council south africa/wim newsletter/LinkedIn banner.jpg','LinkedIn Banner')">
+              <div class="pp-asset-thumb"><img src="img/minerals council south africa/wim newsletter/LinkedIn banner.jpg" alt="LinkedIn Banner"></div>
+              <div class="pp-asset-label">LinkedIn Banner</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/wim newsletter/wim carousel 2.mp4','Carousel')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/wim newsletter/wim carousel 2.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Carousel</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/wim newsletter/wim carousel 1.mp4','Carousel')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/wim newsletter/wim carousel 1.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Carousel</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/wim newsletter/WiM Breakfast.mp4','WiM Breakfast')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/wim newsletter/WiM Breakfast.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">WiM Breakfast</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/wim newsletter/YPP.mp4','YPP')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/wim newsletter/YPP.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">YPP</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+
+       <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Mining Matters</span><span class="pp-project-year">2025</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body">
+          <p class="pp-project-desc">Mining Matters is a prominent, ongoing strategic advocacy campaign and core philosophy that aims to highlight the crucial role the mining sector plays in the country's economy, society, and sustainable development.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/mining matters/Did You know 2 Mining Matters .mp4','Video')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/mining matters/Did You know 2 Mining Matters .mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Did You Know</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/mining matters/Did You Know safety_portrait.mp4','Did You Know- Safety')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/mining matters/Did You Know safety_portrait.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Did You Know- Safety</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/mining matters/Did You Know Wim_portrait.mp4','Did You Know- Women in Mining')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/mining matters/Did You Know Wim_portrait.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Did You Know- Women in Mining</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/mining matters/Did You Know Food on the table portrait.mp4','Did You Know- Food On The Table')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/mining matters/Did You Know Food on the table portrait.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Did You Know- Food On The Table</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/minerals council south africa/mining matters/Post 3 Did You Know_Schools & Learning (Video).mp4','Video')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/minerals council south africa/mining matters/Post 3 Did You Know_Schools & Learning (Video).mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Did You Know - Schools & Learning</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pp-footer-nav">
+      <button class="pp-nav-btn" onclick="openProject('c6')">← Previous</button>
+      <button class="pp-nav-btn pp-nav-btn--next" onclick="openProject('c2')">Next Project →</button>
+    </div>
+  </div>
+
+  <!-- PROJECT PAGE: Motoring Mavericks -->
+  <div class="project-page" id="page-c3">
+    <div class="pp-nav">
+      <button class="pp-back" onclick="closeProject()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back</span>
+      </button>
+      <span class="pp-nav-title">Motoring Mavericks</span>
+      <span class="pp-nav-index">03 / 06</span>
+    </div>
+
+    <div class="pp-hero">
+      <div class="pp-hero-visual p2-bg">
+        <img src="img/motoring mavericks/mm-nada.jpg" alt="Motoring Mavericks" class="pp-hero-logo">
+      </div>
+      <div class="pp-hero-info">
+        <p class="pp-category">Automotive</p>
+        <h1 class="pp-title">Motoring<br>Mavericks</h1>
+        <p class="pp-role">Graphic Designer &amp; Creative Director · 2025–Present</p>
+        <div class="pp-tags">
+          <span>Illustrator</span><span>Canva</span><span>Photoshop</span><span>CapCut</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pp-body">
+      <div class="pp-overview">
+        <div class="pp-section-label">Overview</div>
+        <p><strong>Motoring Mavericks</strong> is a dynamic automotive media brand. I oversee the full visual identity - from logo and colour system to content templates and social media presence.</p>
+      </div>
+      <div class="pp-contributions">
+        <div class="pp-section-label">Role &amp; Contributions</div>
+        <ul class="pp-contrib-list">
+          <li>Full brand identity design</li>
+          <li>Social media template system</li>
+          <li>Social media management</li>
+          <li>Motion graphic intros and video overlays</li>
+          <li>Ongoing content creation and creative direction</li>
+        </ul>
+      </div>
+      <div class="pp-section-label">Key Projects</div>
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Brand Identity</span><span class="pp-project-year">2025</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body open">
+          <p class="pp-project-desc">Complete visual identity system for Motoring Mavericks - logo, colour palette, type system, and usage guidelines.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/motoring mavericks/mm-nada.jpg','Logo')">
+              <div class="pp-asset-thumb"><img src="img/motoring mavericks/mm-nada.jpg" alt="Logo"></div>
+              <div class="pp-asset-label">Logo</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/motoring mavericks/Jonisha Moodley.jpg','Quote Post Template')">
+              <div class="pp-asset-thumb"><img src="img/motoring mavericks/Jonisha Moodley.jpg" alt="Quote Post Template"></div>
+              <div class="pp-asset-label">Quote Post Template</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/motoring mavericks/Milestone post.jpg','Milestone Post')">
+              <div class="pp-asset-thumb"><img src="img/motoring mavericks/Milestone post.jpg" alt="Milestone Post"></div>
+              <div class="pp-asset-label">Milestone Post</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/BTS- sample 2.mp4','BTS Video')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/BTS- sample 2.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">BTS Video</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/MM Reality TV Edit.mp4','Reality TV Edit')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/MM Reality TV Edit.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Reality TV Edit</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/Super Maverick Edit.mp','Super Maverick Edit')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/Super Maverick Edit.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Super Maverick Edit</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/TP Interview.mp4','TP Interview')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/TP Interview.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">TP Interview</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+        </div>
+        </div>
+      </div>
+
+          <div class="pp-project-block">
+         <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Video Content </span><span class="pp-project-year">2026</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body">
+          <p class="pp-project-desc"></p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/video content/Compilation Video(v2).mp4','NADA Connect Video Compilation')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/video content/Compilation Video(v2).mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">NADA Connect Video Compilation</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/video content/Underrated Compilation(1).mp4','Underrated Roles Compilation')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/video content/Underrated Compilation(1).mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Underrated Roles Compilation</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/video content/DYK video.mp4','Did You Know')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/video content/DYK video.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Did You Know</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/video content/Ashley Reddy.mp4','Women In Automotive')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/video content/Ashley Reddy.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Women In Automotive</div>
+            </div>
+            <div class="pp-asset-card pp-asset-card--video" onclick="openLightbox('video/motoring mavericks/video content/Nomndeni Motha.mp4','Women In Automotive')">
+              <div class="pp-asset-thumb">
+                <video class="pp-video-thumb" muted loop preload="metadata" playsinline onmouseenter="this.play()" onmouseleave="this.pause()">
+                  <source src="video/motoring mavericks/video content/Nomndeni Motha.mp4" type="video/mp4">
+                </video>
+                <span class="pp-video-badge">▶</span>
+              </div>
+              <div class="pp-asset-label">Women In Automotive</div>
+            </div>
+      </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pp-footer-nav">
+      <button class="pp-nav-btn" onclick="openProject('c2')">← Previous</button>
+      <button class="pp-nav-btn pp-nav-btn--next" onclick="openProject('c4')">Next Project →</button>
+    </div>
+  </div>
+
+  <!-- PROJECT PAGE: Mitjie Mogoale -->
+  <div class="project-page" id="page-c4">
+    <div class="pp-nav">
+      <button class="pp-back" onclick="closeProject()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back</span>
+      </button>
+      <span class="pp-nav-title">Mitjie Mogoale</span>
+      <span class="pp-nav-index">04 / 06</span>
+    </div>
+
+    <div class="pp-hero">
+      <div class="pp-hero-visual p3-bg">
+        <img src="img/mitjie_mogoale/Mitjie-Logo.png" alt="Mitjie Mogoale" class="pp-hero-logo">
+      </div>
+      <div class="pp-hero-info">
+        <p class="pp-category">Social Services</p>
+        <h1 class="pp-title">Mitjie<br>Mogoale</h1>
+        <p class="pp-role">Brand Designer &amp; Web Developer · 2025–Present</p>
+        <div class="pp-tags"><span>Illustrator</span><span>Photoshop</span><span>Visual Studio Code</span></div>
+      </div>
+    </div>
+
+    <div class="pp-body">
+      <div class="pp-overview">
+        <div class="pp-section-label">Overview</div>
+        <p><strong>Mitjie Mogoale</strong> is a community-driven organisation in the social services space. I designed their brand identity and communications collateral to help them establish a credible, approachable visual presence.</p> 
+      </div>
+      <div class="pp-contributions">
+        <div class="pp-section-label">Role &amp; Contributions</div>
+        <ul class="pp-contrib-list">
+          <li>Brand identity design</li>
+          <li>Website and web hosting management</li>
+          <li>Stationery and print collateral</li>
+          <li>Social media visual templates</li>
+        </ul>
+      </div>
+      <div class="pp-section-label">Key Projects</div>
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Brand Identity &amp; Collateral</span><span class="pp-project-year">2025</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body open">
+          <p class="pp-project-desc">Full identity system including business cards, email signature, and website tailored for community engagement.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/mitjie_mogoale/mitjie logo.jpg','Logo')">
+              <div class="pp-asset-thumb"><img src="img/mitjie_mogoale/mitjie logo.jpg" alt="Mitjie Mogoale Social Work and Wellness Consultanats Logo"></div>
+              <div class="pp-asset-label">Logo</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/mitjie_mogoale/business-card-mockup.jpg','Business Card')">
+              <div class="pp-asset-thumb"><img src="img/mitjie_mogoale/business-card-mockup.jpg" alt="Business Card"></div>
+              <div class="pp-asset-label">Business Card</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/mitjie_mogoale/banner2.jpg','Banner')">
+              <div class="pp-asset-thumb"><img src="img/mitjie_mogoale/banner2.jpg" alt="Banner"></div>
+              <div class="pp-asset-label">Banner</div>
+            </div>
+            <div class="pp-asset-card">
+              <div class="pp-asset-thumb"><a href="https://mdmwellness.co.za/" target="_blank" rel="noopener"><button>Open Website</button></a></div>
+              <div class="pp-asset-label">Website</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pp-footer-nav">
+      <button class="pp-nav-btn" onclick="openProject('c3')">← Previous</button>
+      <button class="pp-nav-btn pp-nav-btn--next" onclick="openProject('c5')">Next Project →</button>
+    </div>
+  </div>
+
+  <!-- PROJECT PAGE: Brew -->
+  <div class="project-page" id="page-c5">
+    <div class="pp-nav">
+      <button class="pp-back" onclick="closeProject()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back</span>
+      </button>
+      <span class="pp-nav-title">Brew</span>
+      <span class="pp-nav-index">05 / 06</span>
+    </div>
+
+    <div class="pp-hero">
+      <div class="pp-hero-visual p4-bg">
+        <img src="img/brew/logo.png" alt="Brew" class="pp-hero-logo">
+      </div>
+      <div class="pp-hero-info">
+        <p class="pp-category">Food &amp; Beverage</p>
+        <h1 class="pp-title">Brew</h1>
+        <p class="pp-role">Brand Designer · 2025</p>
+        <div class="pp-tags"><span>Illustrator</span><span>Photoshop</span></div>
+      </div>
+    </div>
+
+    <div class="pp-body">
+      <div class="pp-overview">
+        <div class="pp-section-label">Overview</div>
+        <p><strong>Brew</strong> is an artisan coffee and beverage concept. I developed a minimal, evocative brand identity that communicates craft, warmth, and a premium sensibility.</p>
+      </div>
+      <div class="pp-contributions">
+        <div class="pp-section-label">Role &amp; Contributions</div>
+        <ul class="pp-contrib-list">
+          <li>Logo and wordmark design</li>
+          <li>Packaging and label design</li>
+          <li>Menu design and print collateral</li>
+          <li>Social media identity</li>
+        </ul>
+      </div>
+      <div class="pp-section-label">Key Projects</div>
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Full Brand Identity</span><span class="pp-project-year">2025</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body open">
+          <p class="pp-project-desc">End-to-end identity for Brew - from the logo system to physical packaging and digital touchpoints.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/brew/sized brew sign.jpg','Signage')">
+              <div class="pp-asset-thumb"><img src="img/brew/sized brew sign.jpg" alt="Brew Signage"></div>
+              <div class="pp-asset-label">Signage</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/brew/logo.png','Logo')">
+              <div class="pp-asset-thumb"><img src="img/brew/logo.png" alt="Brew Logo"></div>
+              <div class="pp-asset-label">Logo</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/brew/Coffee_Brand_Mockup_3.jpg','Packaging')">
+              <div class="pp-asset-thumb"><img src="img/brew/Coffee_Brand_Mockup_3.jpg" alt="Packaging"></div>
+              <div class="pp-asset-label">Packaging</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/brew/uniform.jpg','Uniform')">
+              <div class="pp-asset-thumb"><img src="img/brew/uniform.jpg" alt="Uniform"></div>
+              <div class="pp-asset-label">Uniform</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/brew/business-cards.png','Business Card')">
+              <div class="pp-asset-thumb"><img src="img/brew/business-cards.png" alt="Business Card"></div>
+              <div class="pp-asset-label">Business Card</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/brew/Coffee_Cup_Mockup_2.jpg','Social Media')">
+              <div class="pp-asset-thumb"><img src="img/brew/Coffee_Cup_Mockup_2.jpg" alt="Social Media"></div>
+              <div class="pp-asset-label">Social Media</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/brew/falling paper cups.png','Social Media')">
+              <div class="pp-asset-thumb"><img src="img/brew/falling paper cups.png" alt="Social Media"></div>
+              <div class="pp-asset-label">Social Media</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pp-footer-nav">
+      <button class="pp-nav-btn" onclick="openProject('c4')">← Previous</button>
+      <button class="pp-nav-btn pp-nav-btn--next" onclick="openProject('c6')">Next Project →</button>
+    </div>
+  </div>
+
+  <!-- PROJECT PAGE: GDG Pretoria -->
+  <div class="project-page" id="page-c2">
+    <div class="pp-nav">
+      <button class="pp-back" onclick="closeProject()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back</span>
+      </button>
+      <span class="pp-nav-title">GDG Pretoria</span>
+      <span class="pp-nav-index">02 / 06</span>
+    </div>
+
+    <div class="pp-hero">
+      <div class="pp-hero-visual p5-bg">
+        <img src="img/gdg pretoria/GDG logo.jpg" alt="GDG Pretoria" class="pp-hero-logo">
+      </div>
+      <div class="pp-hero-info">
+        <p class="pp-category">Tech Community</p>
+        <h1 class="pp-title">Google<br>Developers<br>Group <br> Pretoria</h1>
+        <p class="pp-role">Design Lead · 2025–Present</p>
+        <div class="pp-tags"><span>Canva Pro</span><span>Illustrator</span><span>InDesign</span></div>
+      </div>
+    </div>
+
+    <div class="pp-body">
+      <div class="pp-overview">
+        <div class="pp-section-label">Overview</div>
+        <p><strong>GDG Pretoria</strong> (Google Developer Group) is a vibrant developer community. I provide ongoing design leadership for their visual communications - covering event materials, social campaigns, and printed collateral for community meetups and developer events.</p>
+      </div>
+      <div class="pp-contributions">
+        <div class="pp-section-label">Role &amp; Contributions</div>
+        <ul class="pp-contrib-list">
+          <li>Event poster and banner design</li>
+          <li>Social media campaign visuals</li>
+          <li>Print materials for meetups</li>
+          <li>Maintaining brand consistency across touchpoints</li>
+        </ul>
+      </div>
+      <div class="pp-section-label">Key Projects</div>
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Build With AI</span><span class="pp-project-year">2025</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body open">
+          <p class="pp-project-desc">Ongoing design leadership for GDG Pretoria's visual communications - covering event materials, social campaigns, and printed collateral for community meetups and developer events.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/BUILD WITH AI/lanyard.jpg','Lanyard')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/BUILD WITH AI/lanyard.jpg" alt="Lanyard"></div>
+              <div class="pp-asset-label">Lanyard</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/BUILD WITH AI/main-poster.jpg','Main Poster')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/BUILD WITH AI/main-poster.jpg" alt="Main Poster"></div>
+              <div class="pp-asset-label">Main Poster</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/BUILD WITH AI/BWAI x Audi.jpg','BWAI x Audi')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/BUILD WITH AI/BWAI x Audi.jpg" alt="BWAI x Audi"></div>
+              <div class="pp-asset-label">BWAI x Audi</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/BUILD WITH AI/Print-banners.png','Print Banners')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/BUILD WITH AI/Print-banners.png" alt="Print Banners"></div>
+              <div class="pp-asset-label">Print Banners</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/BUILD WITH AI/tshirts.jpeg','T-shirts')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/BUILD WITH AI/tshirts.jpeg" alt="T-shirts"></div>
+              <div class="pp-asset-label">T-shirts</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+        </div>
+        </div>
+      </div>
+
+        <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Google Cloud Study Jam & Robotics Event</span><span class="pp-project-year">2026</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body open">
+          <p class="pp-project-desc">Google Study Jams are interactive, community-driven learning programs designed by Google to help developers and students master Google Cloud (GCP) and Generative AI (Gen AI) technologies</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Google Cloud Study Jam Series/Main poster.png','Main Poster')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Google Cloud Study Jam Series/Main poster.png" alt="Main Poster"></div>
+              <div class="pp-asset-label">Main Poster</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Google Cloud Study Jam Series/speaker poster.png','Speaker Template')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Google Cloud Study Jam Series/speaker poster.png" alt="Speaker Template"></div>
+              <div class="pp-asset-label">Speaker Template</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Robotics/Robotics.jpeg','Robotics Poster')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Robotics/Robotics.jpeg" alt="Robotics Poster"></div>
+              <div class="pp-asset-label">Robotics Poster</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Robotics speaker.jpeg','Speaker Template')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Robotics/Robotics speaker.jpeg" alt="Speaker Template"></div>
+              <div class="pp-asset-label">Speaker Template</div>
+            </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+
+        <div class="pp-project-block">
+          <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">International Women’s Day AI Hackathon</span><span class="pp-project-year">2026</span></div>
+          <span class="pp-toggle">+</span>
+          </div>
+         <div class="pp-project-body open">
+          <p class="pp-project-desc">Designed the official posters and t-shirt graphics for an International Women’s Day hackathon focused on AI solutions by women, for women.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Womens Day Hackathon/Main poster.jpg','Main Poster')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Womens Day Hackathon/Main poster.jpg" alt="Main Poster"></div>
+              <div class="pp-asset-label">Main Poster</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Womens Day Hackathon/speaker 1.jpg','Speaker Template')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Womens Day Hackathon/speaker 1.jpg" alt="Speaker Template"></div>
+              <div class="pp-asset-label">Speaker Template</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Womens Day Hackathon/speaker 1-bio.jpg','Speaker Bio Template')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Womens Day Hackathon/speaker 1-bio.jpg" alt="Speaker Bio Template"></div>
+              <div class="pp-asset-label">Speaker Bio Template</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Womens Day Hackathon/Tshirt-front.jpg','Tshirt (Front)')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Womens Day Hackathon/Tshirt-front.jpg" alt="Tshirt (Front)"></div>
+              <div class="pp-asset-label">Tshirt (Front)</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Womens Day Hackathon/lead back.jpg','Tshirt Back')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Womens Day Hackathon/lead back.jpg" alt="Tshirt Back"></div>
+              <div class="pp-asset-label">Tshirt Back</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/gdg pretoria/Womens Day Hackathon/volunteer back.jpg','Tshirt Back')">
+              <div class="pp-asset-thumb"><img src="img/gdg pretoria/Womens Day Hackathon/volunteer back.jpg" alt="Tshirt Back"></div>
+              <div class="pp-asset-label">Tshirt Back</div>
+            </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+        </div>
+      </div>
+    </div>
+    <div class="pp-footer-nav">
+      <button class="pp-nav-btn" onclick="openProject('c1')">← Previous</button>
+      <button class="pp-nav-btn pp-nav-btn--next" onclick="openProject('c3')">Next Project →</button>
+    </div>
+  </div>
+
+  <!-- PROJECT PAGE: Molawa -->
+  <div class="project-page" id="page-c6">
+    <div class="pp-nav">
+      <button class="pp-back" onclick="closeProject()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back</span>
+      </button>
+      <span class="pp-nav-title">Molawa</span>
+      <span class="pp-nav-index">06 / 06</span>
+    </div>
+
+    <div class="pp-hero">
+      <div class="pp-hero-visual p6-bg">
+        <img src="img/molawa/signage.jpg" alt="Molawa" class="pp-hero-logo">
+      </div>
+      <div class="pp-hero-info">
+        <p class="pp-category">Fashion</p>
+        <h1 class="pp-title">Molawa</h1>
+        <p class="pp-role">Graphic Designer &amp; Brand Strategist · 2025</p>
+        <div class="pp-tags">
+          <span>Illustrator</span><span>Photoshop</span><span>InDesign</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pp-body">
+      <div class="pp-overview">
+        <div class="pp-section-label">Overview</div>
+        <p><strong>Molawa</strong> is a contemporary African fashion and lifestyle brand. They engaged me to establish a cohesive brand identity that could scale across digital and physical touchpoints — from clothing tags and packaging to social media.</p>
+      </div>
+      <div class="pp-contributions">
+        <div class="pp-section-label">Role &amp; Contributions</div>
+        <ul class="pp-contrib-list">
+          <li>Developed full brand identity: logo, colour system, typography, and brand guidelines</li>
+          <li>Designed labels, tags, and packaging</li>
+          <li>Created social media templates and marketing collateral</li>
+          <li>Designed signage and billboard applications</li>
+        </ul>
+      </div>
+      <div class="pp-section-label">Key Projects</div>
+      <div class="pp-project-block">
+        <div class="pp-project-header" onclick="togglePPBlock(this)">
+          <div><span class="pp-project-title">Brand Identity</span><span class="pp-project-year">2025</span></div>
+          <span class="pp-toggle">+</span>
+        </div>
+        <div class="pp-project-body open">
+          <p class="pp-project-desc">End-to-end brand identity and collateral system for the Molawa fashion label - covering everything from in-store experience to social media presence.</p>
+          <div class="pp-asset-scroll-wrap">
+          <button class="pp-scroll-btn pp-scroll-btn--left" onclick="scrollAssets(this,-1)" aria-label="Scroll left">‹</button>
+          <div class="pp-asset-scroll">
+
+            <div class="pp-asset-card" onclick="openLightbox('img/molawa/signage.jpg','Signage')">
+              <div class="pp-asset-thumb"><img src="img/molawa/signage.jpg" alt="Signage"></div>
+              <div class="pp-asset-label">Signage</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/molawa/Business-card.jpg','Business Card')">
+              <div class="pp-asset-thumb"><img src="img/molawa/Business-card.jpg" alt="Business Card"></div>
+              <div class="pp-asset-label">Business Card</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/molawa/label.jpg','Label & Tags')">
+              <div class="pp-asset-thumb"><img src="img/molawa/label.jpg" alt="Label"></div>
+              <div class="pp-asset-label">Label &amp; Tags</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/molawa/tshirt-tag.jpg','Clothing Tags')">
+              <div class="pp-asset-thumb"><img src="img/molawa/tshirt-tag.jpg" alt="T-shirt Tags"></div>
+              <div class="pp-asset-label">Clothing Tags</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/molawa/poster.jpg','Poster')">
+              <div class="pp-asset-thumb"><img src="img/molawa/poster.jpg" alt="Poster"></div>
+              <div class="pp-asset-label">Poster</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/molawa/packaging.jpg','Packaging')">
+              <div class="pp-asset-thumb"><img src="img/molawa/packaging.jpg" alt="Packaging"></div>
+              <div class="pp-asset-label">Packaging</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/molawa/big-billboard-template-building-city-(1).jpg','Billboard')">
+              <div class="pp-asset-thumb"><img src="img/molawa/big-billboard-template-building-city-(1).jpg" alt="Billboard"></div>
+              <div class="pp-asset-label">Billboard</div>
+            </div>
+            <div class="pp-asset-card" onclick="openLightbox('img/molawa/social-media-post.jpg','Social Media')">
+              <div class="pp-asset-thumb"><img src="img/molawa/social-media-post.jpg" alt="Social Media Post"></div>
+              <div class="pp-asset-label">Social Media</div>
+            </div>
+          </div>
+          <button class="pp-scroll-btn pp-scroll-btn--right" onclick="scrollAssets(this,1)" aria-label="Scroll right">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pp-footer-nav">
+      <button class="pp-nav-btn" onclick="openProject('c5')">← Previous</button>
+      <button class="pp-nav-btn pp-nav-btn--next" onclick="openProject('c1')">Next Project →</button>
+    </div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
